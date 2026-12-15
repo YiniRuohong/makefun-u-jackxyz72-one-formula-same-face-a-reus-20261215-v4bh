@@ -1,0 +1,1 @@
+MIRA = face(almond #3 eyes, blunt jaw, chin scar) x film(35mm matte, teal shadow) x sun(45deg window, cold rim). Fill [diner|dock|chapel]. Audit: scar moved? sun moved? teal crept?

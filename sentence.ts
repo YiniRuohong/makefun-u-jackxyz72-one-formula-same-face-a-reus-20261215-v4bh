@@ -1,0 +1,2 @@
+export const sentence =
+  "MIRA = F(almond #3 eyes, blunt jaw, chin scar) x S(35mm matte, teal shadow) x L(45deg window, cold rim). Plug [diner|dock|chapel]. scar moved? sun moved? teal crept? any yes = you shot her sister.";
